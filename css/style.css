@@ -1,0 +1,309 @@
+:root {
+  --ef-blue-dark: #000c2d;
+  --ef-blue-medium: #001a4d;
+  --ef-blue-light: #003399;
+  --ef-yellow: #d1ff00; 
+  --ef-white: #ffffff;
+  --ef-gray: #b0b0b0;
+  --ef-black: #050505;
+  --ef-gradient: linear-gradient(135deg, var(--ef-blue-dark) 0%, var(--ef-blue-light) 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--ef-blue-dark);
+  background-image: radial-gradient(circle at top right, var(--ef-blue-medium), transparent);
+  color: var(--ef-white);
+  margin: 0;
+  padding-top: 80px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav {
+  background: rgba(0, 12, 45, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid var(--ef-yellow);
+  height: 70px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-weight: 900;
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--ef-white);
+}
+
+nav .logo span {
+  color: var(--ef-yellow);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a:hover {
+  color: var(--ef-yellow);
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: var(--ef-gradient);
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 40px 10%;
+}
+
+.product-card {
+  background: var(--ef-blue-medium);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--ef-yellow);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info h3 {
+  color: var(--ef-yellow);
+  margin-top: 0;
+}
+
+.price-tag {
+  background: var(--ef-yellow);
+  color: var(--ef-black);
+  padding: 5px 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.contact-section {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ef-yellow);
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  background: var(--ef-blue-dark);
+  border: 1px solid var(--ef-blue-light);
+  color: white;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--ef-yellow);
+  box-shadow: 0 0 8px rgba(209, 255, 0, 0.3);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: var(--ef-yellow);
+  color: var(--ef-black);
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--ef-white);
+  box-shadow: 0 5px 15px rgba(209, 255, 0, 0.4);
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  border-top: 1px solid var(--ef-blue-light);
+  font-size: 0.8rem;
+  color: var(--ef-gray);
+}
+.ef-preview-box {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--ef-blue-light);
+    background: var(--ef-black);
+    line-height: 0;
+}
+
+.short-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: brightness(0.9);
+    transition: filter 0.3s ease;
+}
+
+.ef-preview-box:hover .short-video {
+    filter: brightness(1.1);
+}
+.video-label {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: var(--ef-yellow);
+    color: var(--ef-black);
+    padding: 6px 12px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 3px;
+    pointer-events: none;
+}
+
+.confirmacion {
+    display: none;
+    color: green;
+    margin-top: 10px;
+}
+
+.btn:focus + .confirmacion {
+    display: block;
+}
+
+
+.seccion-social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    padding-top: 15px;
+    border-top: 1px solid #f1f1f1;
+}
+
+.titulo-social {
+    font-size: 18px;
+    font-weight: bold;
+    color: #012840;
+}
+
+.grupo-iconos {
+    display: flex;
+    gap: 20px;
+}
+
+.icono-red {
+    color: #8E8E8E;
+    font-size: 22px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.icono-red:hover {
+    transform: scale(1.2);
+}
+
+.fa-tiktok:hover {
+    color: #000000;
+}
+
+.fa-youtube:hover {
+    color: #FF0000;
+}
+
+.fa-twitch:hover {
+    color: #9146FF;
+}
+
+.fa-discord:hover {
+    color: #5865F2;
+}
+
+.fa-steam:hover {
+    color: #171a21;
+}
+
+.fa-bolt:hover {
+    color: #53FC18;
+}
+
+@media (max-width: 850px) {
+    .ficha-tecnica {
+        float: none;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto 30px auto;
+    }
+
+    .tarjeta {
+        padding: 30px 20px;
+    }
+
+    .seccion-social {
+        justify-content: center;
+    }
+}
+
+.fa-envelope:hover { 
+    color: #0078D4; 
+}
+
+.fa-envelope:hover { 
+    color: #EA4335; 
+}
